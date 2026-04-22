@@ -1,0 +1,14 @@
+node_modules/
+uploads/
+.DS_Store
+*.log
+.env
+.env.local
+dist/
+.vite/
+client/node_modules/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
